@@ -24,7 +24,7 @@
     "hexo-theme-landscape": "^1.0.0"
   },
   "devDependencies": {
-    "cz-conventional-changelog": "^3.3.0"
+    "cz-conventional-changelog": "^6.0.0"
   },
   "config": {
     "commitizen": {
